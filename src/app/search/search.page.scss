@@ -1,0 +1,123 @@
+ion-searchbar {
+  --padding-start: 12px;
+  --padding-end: 12px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  --background: rgba(255, 107, 53, 0.1);
+  --border-radius: 12px;
+  margin: 16px 8px;
+}
+
+ion-searchbar::part(container) {
+  background: rgba(255, 107, 53, 0.1);
+  border-radius: 12px;
+}
+
+.spinner {
+  display: flex;
+  justify-content: center;
+  margin: 32px 0;
+}
+
+.search-results {
+  padding: 0 8px;
+}
+
+.search-item {
+  --padding-start: 12px;
+  --padding-end: 12px;
+  --padding-top: 12px;
+  --padding-bottom: 12px;
+  --background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(224, 94, 47, 0.05) 100%);
+  margin: 8px 0;
+  border-radius: 12px;
+  border-left: 4px solid #ff6b35;
+  
+  ion-avatar {
+    width: 60px;
+    height: 90px;
+    margin-right: 12px;
+    border-radius: 8px;
+    overflow: hidden;
+    
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  .movie-label {
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 0 0 4px 0;
+    }
+
+    h3 {
+      font-size: 13px;
+      color: #ff6b35;
+      font-weight: 600;
+      margin: 0 0 6px 0;
+    }
+
+    p {
+      font-size: 12px;
+      color: #b0b0b0;
+      margin: 0;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+  }
+}
+
+.no-results {
+  padding: 32px 16px;
+  text-align: center;
+
+  ion-card {
+    --background: linear-gradient(135deg, #2a2a2a 0%, #1e1e1e 100%);
+    margin: 0;
+
+    ion-card-content {
+      padding: 32px 16px;
+
+      p {
+        font-size: 14px;
+        margin: 8px 0;
+        color: #b0b0b0;
+
+        &:first-child {
+          font-weight: 600;
+          color: #ffffff;
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
+
+.min-chars {
+  padding: 32px 16px;
+  text-align: center;
+
+  ion-card {
+    --background: linear-gradient(135deg, rgba(255, 107, 53, 0.1) 0%, rgba(224, 94, 47, 0.05) 100%);
+    margin: 0;
+    border: 1px solid rgba(255, 107, 53, 0.3);
+
+    ion-card-content {
+      padding: 16px;
+
+      p {
+        font-size: 14px;
+        color: #ff6b35;
+        font-weight: 600;
+        margin: 0;
+      }
+    }
+  }
+}
